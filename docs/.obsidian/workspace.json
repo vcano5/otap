@@ -1,0 +1,194 @@
+{
+  "main": {
+    "id": "0e062dffdf026b8d",
+    "type": "split",
+    "children": [
+      {
+        "id": "0ace3a42a72fcd69",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "30742af4a7b6eecc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-concepto-y-vision.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01-concepto-y-vision"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d74bcfaa56971ca3",
+    "type": "split",
+    "children": [
+      {
+        "id": "8aacbec533699107",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e198da9f29ec843a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "382e1bb0e16033d9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1e9818de5aba6c52",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0097a2be28627560",
+    "type": "split",
+    "children": [
+      {
+        "id": "f69fa0d7a1e57f26",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dd8285e8b46493ec",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "02 - Problemas del Transporte Actual en Juárez.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 02 - Problemas del Transporte Actual en Juárez"
+            }
+          },
+          {
+            "id": "e168fda3053674cd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "02 - Problemas del Transporte Actual en Juárez.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 02 - Problemas del Transporte Actual en Juárez"
+            }
+          },
+          {
+            "id": "9726cc46591683ec",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9ce2a9d5eb2e5bc8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "766d74d64e6b1775",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "02 - Problemas del Transporte Actual en Juárez.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 02 - Problemas del Transporte Actual en Juárez"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e198da9f29ec843a",
+  "lastOpenFiles": [
+    "04-modelos-de-verificacion.md",
+    "03-arquitectura-tecnica.md",
+    "05-gobernanza-y-resistencia-a-corrupcion.md",
+    "02-problemas-del-transporte-actual-en-juarez.md",
+    "01-concepto-y-vision.md"
+  ]
+}
